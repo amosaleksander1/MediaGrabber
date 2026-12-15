@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-15",
   "upstream": {
-    "yt-dlp": "2026.12.06",
-    "gallery-dl": "2026.12.07",
-    "deno": "v2.9.8",
+    "yt-dlp": "2026.12.12",
+    "gallery-dl": "2026.12.15",
+    "deno": "v2.9.9",
     "ffmpeg-btbn": "latest",
     "ffmpeg-macos-arm64": "1795207104_9.1",
     "ffmpeg-macos-x64": "1795212433_9.1"
